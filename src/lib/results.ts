@@ -141,8 +141,17 @@ export const LEAGUE_MATCH_RESULTS: Record<string, { home: number; away: number }
   "L6-BAY-SLA": { home: 3, away: 5 },
   "L6-MUN-LEI": { home: 1, away: 1 },
   "L6-NAP-BRU": { home: 2, away: 1 },
-  // Pendientes de la J6 (9 dic, aún sin resultados): BET-COM, SVK-SHK,
-  // ARS-RMA, DOR-INT, LAS-FEN, LIV-POR, PSV-ATM, LEN-BOD, STU-LIL.
+  // J6 (9 dic 2026, verificado con ESPN/VAVEL/CBS/Al Jazeera/Sofascore)
+  "L6-BET-COM": { home: 0, away: 0 },
+  "L6-SVK-SHK": { home: 0, away: 3 },
+  "L6-ARS-RMA": { home: 2, away: 4 },
+  "L6-DOR-INT": { home: 2, away: 1 },
+  "L6-LAS-FEN": { home: 2, away: 2 },
+  "L6-LIV-POR": { home: 1, away: 2 },
+  "L6-PSV-ATM": { home: 1, away: 1 },
+  "L6-LEN-BOD": { home: 4, away: 0 },
+  "L6-STU-LIL": { home: 0, away: 1 },
+  // Jornada 6 completa (18/18).
 };
 
 // ───────────── ELIMINATORIAS (play-off, octavos, cuartos, semis, final) ─────────────
@@ -164,7 +173,7 @@ export const TOURNAMENT_OUTCOME: {
 
 // ───────────── METADATOS ─────────────
 export const RESULTS_LAST_UPDATE = {
-  iso: "2026-12-09T00:00:00Z",
+  iso: "2026-12-10T00:00:00Z",
   by: "Claude (actualización manual pedida en chat)",
   source: "UEFA.com + CBS Sports + ESPN/VAVEL (verificado con 2+ fuentes por partido)",
 };
